@@ -4,6 +4,7 @@ export default function Post({post}) {
             <h1>{post.id}</h1>
             <h3>{post.title}</h3>
             <p>{post.body}</p>
+            <p>{post.title}</p>
             
         </div>
     )
